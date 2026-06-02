@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Speaking Skills</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            min-height: 100vh;
+        }
+
+        .video-bg {
+            position: fixed; 
+            top: 0;
+            left: 0;
+            width: 100vw;    
+            height: 100vh;   
+            object-fit: cover; 
+            z-index: -1;     
+        }
+
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.15); 
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px); 
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .navbar h1 {
+            font-size: 20px;
+        }
+
+        .navbar ul {
+            list-style: none;
+        }
+
+        .menu-game {
+            display: inline-block;
+            border: 1px solid rgba(0, 245, 255, 0.4); 
+            padding: 8px 16px;                        
+            border-radius: 8px;                       
+            background: rgba(0, 245, 255, 0.05);      
+            transition: 0.3s;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .menu-game:hover {
+            background: rgba(0, 245, 255, 0.2);
+            border-color: #00f5ff;
+            box-shadow: 0 0 10px rgba(0, 245, 255, 0.3);
+        }
+
+        .wrapper-content {
+            display: flex;
+            justify-content: center; 
+            align-items: flex-start; 
+            gap: 25px;               
+            margin: 40px auto;        
+            padding: 0 20px;
+            width: 100%;
+            max-width: 900px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .container {
+            padding: 30px; 
+            box-shadow: 0 0 30px #010101;
+            border-radius: 15px;
+            width: 50%; 
+            min-height: 450px; 
+            backdrop-filter: blur(12px);
+            background-color: rgba(30, 41, 59, 0.8); 
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+
+        .container:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
+        }
+
+        .container h2 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .container h4, .container p, .container ul {
+            font-weight: normal;
+            line-height: 1.6; 
+            font-size: 15px;
+        }
+
+        .rules-list {
+            list-style-position: inside;
+            margin-top: 15px;
+        }
+
+        .rules-list li {
+            margin-bottom: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            .wrapper-content {
+                flex-direction: column;
+                align-items: center;
+                margin: 20px auto;
+            }
+
+            .container {
+                width: 100%;
+                min-height: auto;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div>
+            <h1 style="color: white; margin: 0;">Public Speaking Skills</h1>
+        </div>
+        <ul>
+            <li>
+                <a href="game3.html" class="menu-game">🎮 Main Game</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="wrapper-content">
+        <div class="container">
+            <h2 style="color: aliceblue;">WHAT IS PS?</h2>
+            <h4 style="color: rgb(0, 255, 30);">
+                Public Speaking is the skill of structuring and delivering a clear, engaging, and impactful oral presentation to an audience, focusing on confidence, body language, and effective communication.
+            </h4>
+        </div>
+
+        <div class="container">
+            <h2 style="color: white;">Core Rules of PS</h2>
+            <p class="intro-text" style="color: rgb(0, 255, 30)">The Rules of Public Speaking:</p>
+            
+            <ul class="rules-list" style="color: rgb(0, 255, 30);">
+                <li>
+                    <strong>1. The 30-Second Hook</strong>
+                    <p>Capture attention instantly at the start with a question, story, or shocking fact.</p>
+                </li>
+                <li>
+                    <strong>2. The 10-20-30 Slide Rule</strong>
+                    <p>Maximum 10 slides, maximum 20 minutes, and minimum 30pt font size.</p>
+                </li>
+                <li>
+                    <strong>3. Audience-Centric Tone</strong>
+                    <p>Adapt your language and topic to match the listeners' background.</p>
+                </li>
+                <li>
+                    <strong>4. 3-Second Eye Contact</strong>
+                    <p>Look at individual audience members for 3 seconds to build a real connection.</p>
+                </li>
+                <li>
+                    <strong>5. Vocal & Physical Variety</strong>
+                    <p>Use deliberate hand gestures, open posture, and change your tone/pitch to avoid sounding robotic.</p>
+                </li>
+                <li>
+                    <strong>6. Direct Q&A Method</strong>
+                    <p>State your answer directly first, then back it up with a brief explanation.</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <video autoplay muted loop class="video-bg">
+        <source src="WhatsApp Video 2026-05-24 at 13.43.46.mp4">
+    </video>
+
+</body>
+</html>

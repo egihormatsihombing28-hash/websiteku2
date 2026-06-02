@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning English - Home</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .video-bg {
+            position: fixed; 
+            top: 0;
+            left: 0;
+            width: 100vw;    
+            height: 100vh;   
+            object-fit: cover; 
+            z-index: -1;     
+        }
+
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.15); 
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px); 
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar h1 {
+            font-size: 26px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #00f5ff;
+            text-shadow: 0 0 10px rgba(0, 245, 255, 0.5);
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .home-container {
+            width: 100%;
+            max-width: 800px;
+            padding: 40px;
+            background-color: rgba(30, 41, 59, 0.85);
+            box-shadow: 0 0 35px rgba(0, 245, 255, 0.4);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            text-align: center;
+        }
+
+        .home-container h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .home-container p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: rgb(200, 200, 200);
+            margin-bottom: 30px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+
+        .feature-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 14px;
+        }
+
+        .feature-box strong {
+            display: block;
+            color: #00f5ff;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+
+        .btn-start {
+            display: inline-block;
+            background: linear-gradient(45deg, #00f5ff, #A855F7);
+            color: white;
+            text-decoration: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 245, 255, 0.4);
+        }
+
+        .btn-start:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(168, 85, 247, 0.6);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(0, 0, 0, 0.4);
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* MEDIA QUERY RESPONSIF HP */
+        @media (max-width: 768px) {
+            .navbar h1 {
+                font-size: 20px;
+            }
+
+            .home-container {
+                padding: 25px;
+                margin: 10px;
+            }
+
+            .home-container h2 {
+                font-size: 22px;
+            }
+
+            .home-container p {
+                font-size: 14px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .btn-start {
+                padding: 12px 30px;
+                font-size: 16px;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR UTAMA -->
+    <nav class="navbar">
+        <h1>Learning English</h1>
+    </nav>
+    
+    <!-- KONTEN UTAMA HOME -->
+    <div class="main-content">
+        <div class="home-container">
+            <h2>Welcome to Your English Learning Platform</h2>
+            <p>
+                This platform is specifically designed to help you master advanced English skills interactively. Here, you'll learn three key pillars that are crucial for both academic and professional work.
+
+            <!-- TOMBOL MENUJU HALAMAN UTAMA (index.html awal kamu) -->
+            <a href="halaman.html" class="btn-start">Get Started 🚀</a>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        &copy; 2026 Learning English Platform. Built with Passion.
+    </footer>
+
+    <!-- BACKGROUND VIDEO -->
+    <video autoplay muted loop class="video-bg">
+        <source src="WhatsApp Video 2026-05-24 at 13.43.46.mp4">
+    </video>
+    
+</body>
+</html>
